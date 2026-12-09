@@ -1,0 +1,19 @@
+# SQL from Zero 🚀
+
+Free beginner SQL course by **4NTech**, using Microsoft SQL Server.
+Every step has a YouTube video and a ready-to-run `.sql` practice file.
+
+📺 YouTube: https://www.youtube.com/@4ntech16
+
+## How to use a file
+1. Click the file below, then click the **Download raw file** button (⬇ icon at the top right).
+2. Open it in **SSMS** (File → Open → File…) or in **VS Code** on Mac.
+3. Press **F5** (or click **Execute**) to run it.
+
+## Steps
+| Step | Video topic | Practice file |
+|---|---|---|
+| 1 | What is SQL & a Database? | [Step01_What_is_SQL.sql](Step01_What_is_SQL.sql) |
+| 2 | Install SQL Server & SSMS | [Step02_First_Query.sql](Step02_First_Query.sql) |
+
+More steps are added as new videos come out (28 steps in total).
