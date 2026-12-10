@@ -15,5 +15,7 @@ Every step has a YouTube video and a ready-to-run `.sql` practice file.
 |---|---|---|
 | 1 | What is SQL & a Database? | [Step01_What_is_SQL.sql](Step01_What_is_SQL.sql) |
 | 2 | Install SQL Server & SSMS | [Step02_First_Query.sql](Step02_First_Query.sql) |
+| 3 | Build the BankDemo database | [Step03_Create_BankDemo.sql](Step03_Create_BankDemo.sql) |
+| 4 | SELECT & FROM | [Step04_SELECT_FROM.sql](Step04_SELECT_FROM.sql) |
 
 More steps are added as new videos come out (28 steps in total).
