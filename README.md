@@ -18,5 +18,7 @@ Every step has a YouTube video and a ready-to-run `.sql` practice file.
 | 3 | Build the BankDemo database | [Step03_Create_BankDemo.sql](Step03_Create_BankDemo.sql) |
 | 4 | SELECT & FROM | [Step04_SELECT_FROM.sql](Step04_SELECT_FROM.sql) |
 | 5 | WHERE – filtering rows | [Step05_WHERE.sql](Step05_WHERE.sql) |
+| 6 | Working with NULL | [Step06_NULL.sql](Step06_NULL.sql) |
+| 7 | ORDER BY, TOP & DISTINCT | [Step07_ORDER_BY_TOP_DISTINCT.sql]
 
 More steps are added as new videos come out (28 steps in total).
