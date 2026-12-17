@@ -20,5 +20,8 @@ Every step has a YouTube video and a ready-to-run `.sql` practice file.
 | 5 | WHERE – filtering rows | [Step05_WHERE.sql](Step05_WHERE.sql) |
 | 6 | Working with NULL | [Step06_NULL.sql](Step06_NULL.sql) |
 | 7 | ORDER BY, TOP & DISTINCT | [Step07_ORDER_BY_TOP_DISTINCT.sql]
+| 8 | Text functions | [Step08_Text_Functions.sql](Step08_Text_Functions.sql) |
+| 9 | Date functions | [Step09_Date_Functions.sql](Step09_Date_Functions.sql) |
+| 10 | Numbers, CAST & CONVERT | [Step10_Numbers_CAST_CONVERT.sql](Step10_Numbers_CAST_CONVERT.sql) |
 
 More steps are added as new videos come out (28 steps in total).
